@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Systems Integration and Architecture 2</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="icon" type="png" href="systeminteg.png">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">ITEC<span>116</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom ms-lg-3 mt-3 mt-lg-0">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Showcase Your <span>Projects</span> In Style</h1>
+                    <p class="hero-subtitle">Create an impressive portfolio that highlights your best work. Click on any project to see detailed information and overview of the project.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#projects" class="btn btn-primary-custom">View Projects</a>
+                        <a href="#contact" class="btn btn-outline-custom">Contact Me</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="img-fluid rounded-3 shadow-lg" alt="Hero Image">
+                        <div class="position-absolute bottom-0 start-0 bg-white p-3 rounded-3 shadow m-3">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-primary rounded-circle p-2 me-2">
+                                    <i class="bi bi-briefcase text-white"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-0">6+ Projects</h6>
+                                    <small class="text-muted">Successfully delivered</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="py-5" id="projects">
+        <div class="container py-5">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <p class="text-center mb-5 text-muted">Click on any project to view details</p>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web-Based</button>
+                <button class="filter-btn" data-filter="mobile">Mobile App</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div class="row g-4 projects-container">
+                <!-- Project 1 - Group A -->
+                <div class="col-md-4 project-item" data-category="web">
+                    <a href="#" class="project-card" data-bs-toggle="modal" data-bs-target="#projectModal1">
+                        <div class="project-img-container">
+                            <img src="attendanceui2.png" 
+                                 class="project-img" alt="Web-Based Attendance System">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Web-Based</span>
+                            <h3 class="project-title">Student Attendance Management System</h3>
+                            <p class="project-description">A fully responsive attendance management systems for students.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML/CSS</span>
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">PHPMYSQL</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                              
+                <!-- Project 3 - Group C -->
+                <div class="col-md-4 project-item" data-category="ecommerce">
+                    <a href="#" class="project-card" data-bs-toggle="modal" data-bs-target="#projectModal3">
+                        <div class="project-img-container">
+                            <img src="pc.png" 
+                                 class="project-img" alt="Inventory System">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Web-Based</span>
+                            <h3 class="project-title">PC SET STORE</h3>
+                            <p class="project-description">generally offer a wide range of options, from pre-built systems and individual components to custom PC building services and peripherals.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">CSS</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 4 - Group D -->
+                <div class="col-md-4 project-item" data-category="branding">
+                    <a href="#" class="project-card" data-bs-toggle="modal" data-bs-target="#projectModal4">
+                        <div class="project-img-container">
+                            <img src="clothing.png" 
+                                 class="project-img" alt="CLOTHING STORE">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Web-Based</span>
+                            <h3 class="project-title">Clothing Store</h3>
+                            <p class="project-description">what someone wears, covering material (cotton, silk), style (boho, tailored), color, fit (loose, tight), features (ruffles, pockets), and occasion (casual, formal) to convey personality, status, or mood, using sensory details like fabric feel and visual elements like patterns and cuts to paint a full picture.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 5 - Group E -->
+                <div class="col-md-4 project-item" data-category="web">
+                    <a href="#" class="project-card" data-bs-toggle="modal" data-bs-target="#projectModal5">
+                        <div class="project-img-container">
+                            <img src="blog.png" 
+                                 class="project-img" alt="Blog Post">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Web-Based</span>
+                            <h3 class="project-title">Blog Post</h3>
+                            <p class="project-description">Struggling to get your photography noticed? Discover 10 simple tricks (from lighting to angles) to make your pics pop, even if you're a total beginner!</p>
+                            <div class="project-tags">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">HTML/CSS</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 6 - Group F -->
+                <div class="col-md-4 project-item" data-category="web">
+                    <a href="#" class="project-card" data-bs-toggle="modal" data-bs-target="#projectModal6">
+                        <div class="project-img-container">
+                            <img src="smartapp.png" 
+                                 class="project-img" alt="Smart App Admin">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Web-Based</span>
+                            <h3 class="project-title">Smart App Admin</h3>
+                            <p class="project-description">Streamline your community operations with our comprehensive management system. Efficiently handle events, members, locations, and requests all in one place.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">Bootstrap</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <!-- FOR GROUP A ONLY -->
+    <div class="modal fade" id="projectModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Student Attendance Management System</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="attendanceui.png"
+                         class="modal-project-img" alt="Web-Based Attendance System">
+                    
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h4>Project Overview</h4>
+                            <p>A simple attendance management system for students in BSIT 4-2 with PHP and JavaScript, featuring attendance for this semester functionality, user authentication, and secure data information.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul class="modal-features">
+                                <li>Responsive design for all devices</li>
+                                <li>Attendance Management</li>
+                                <li>CRUD Features</li>
+                                <li>Admin dashboard for attendance records</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h5>Tech Stack</h5>
+                            <div class="modal-tech-stack">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MYSQL</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            
+                            <h5 class="mt-4">Project Info</h5>
+                            <p><strong>Group A:</strong> Attendance System</p>
+                            <p><strong>Duration:</strong> 1 year</p>
+                            <p><strong>Team Size:</strong> 6 members</p>
+                            
+                            <div class="mt-4">
+                                <a href="http://localhost/STUDENT%20ATTENDANCE/attendance/index.php" class="btn btn-primary-custom w-100 mb-2">Live Demo</a>
+                                <a href="https://github.com/carl-john-dev/itec116-studentattendance-finals/tree/main/STUDENT%20ATTENDANCE" class="btn btn-outline-custom w-100">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 - Group B -->
+    <div class="modal fade" id="projectModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">E-Learning Management System</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         class="modal-project-img" alt="E-Learning Platform">
+                    
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h4>Project Overview</h4>
+                            <p>A comprehensive e-learning platform for BSIT 4-2 students with PHP and MySQL, featuring course management, student enrollment, and progress tracking functionality.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul class="modal-features">
+                                <li>Course creation and management</li>
+                                <li>Student enrollment system</li>
+                                <li>Progress tracking and reports</li>
+                                <li>Assignment submission</li>
+                                <li>Grade management</li>
+                                <li>Discussion forums</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h5>Tech Stack</h5>
+                            <div class="modal-tech-stack">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">Bootstrap</span>
+                                <span class="tech-badge">AJAX</span>
+                            </div>
+                            
+                            <h5 class="mt-4">Project Info</h5>
+                            <p><strong>Group B:</strong> E-Learning System</p>
+                            <p><strong>Duration:</strong> 1 year</p>
+                            <p><strong>Team Size:</strong> 6 members</p>
+                            
+                            <div class="mt-4">
+                                <a href="http://localhost/elearning-system" class="btn btn-primary-custom w-100 mb-2">Live Demo</a>
+                                <a href="https://github.com/carl-john-dev/itec116-elearning-system" class="btn btn-outline-custom w-100">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 - Group C -->
+    <div class="modal fade" id="projectModal3" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Inventory Management System</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="pc2.png" 
+                         class="modal-project-img" alt="Inventory System">
+                    
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h4>Project Overview</h4>
+                            <p>They cater to various needs, including general productivity, professional use, and high-performance gaming, with both physical and online shopping options available. </p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul class="modal-features">
+                                <li>High-end gaming PCs</li>
+                                <li>Professional PCs</li>
+                                <li>Gaming PCs</li>
+                                <li>PCs for business</li>
+                                <li>PCs for home</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h5>Tech Stack</h5>
+                            <div class="modal-tech-stack">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">CSS</span>
+                            </div>
+                            
+                            <h5 class="mt-4">Project Info</h5>
+                            <p><strong>Group C:</strong> Inventory System</p>
+                            <p><strong>Duration:</strong> 1 year</p>
+                            <p><strong>Team Size:</strong> 6 members</p>
+                            
+                            <div class="mt-4">
+                                <a href="https://github.com/carl-john-dev/itec116-pcstore-finals/tree/main/PC%20STORE" class="btn btn-primary-custom w-100 mb-2">Live Demo</a>
+                                <a href="https://github.com/carl-john-dev/itec116-pcstore-finals" class="btn btn-outline-custom w-100">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 - Group D -->
+    <div class="modal fade" id="projectModal4" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         class="modal-project-img" alt="CLOTHING STORE">
+                    
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h4>Project Overview</h4>
+                            <p>details the entire process from concept to sale, including market research, design, sourcing materials, production (pattern making, cutting, sewing, finishing), branding, marketing (online/retail), and financials (costs, pricing, funding), aiming to create a viable business or product line, whether it's a simple DIY item or a full fashion brand.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul class="modal-features">
+                                <li>Protection</li>
+                                <li>Thermal Comfort</li>
+                                <li>Moisture Management</li>
+                                <li>Tactile Comfort</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h5>Tech Stack</h5>
+                            <div class="modal-tech-stack">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            
+                            <h5 class="mt-4">Project Info</h5>
+                            <p><strong>Group D:</strong> Clothing Store</p>
+                            <p><strong>Duration:</strong> 1 year</p>
+                            <p><strong>Team Size:</strong> 6 members</p>
+                            
+                            <div class="mt-4">
+                                <a href="http://localhost/SHOPNGANI/index.html" class="btn btn-primary-custom w-100 mb-2">Live Demo</a>
+                                <a href="https://github.com/carl-john-dev/ITEC116-CLOTHINGSTORE-FINALS/tree/main/SHOPNGANI" class="btn btn-outline-custom w-100">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 - Group E -->
+    <div class="modal fade" id="projectModal5" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Blog Post</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="blog.png" 
+                         class="modal-project-img" alt="Blog Post">
+                    
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h4>Project Overview</h4>
+                            <p>a roadmap for your article, typically structured with an engaging title, a hook-filled introduction, a body with clear headings and subheadings (H2s, H3s) supported by details, and a concluding summary with a Call-to-Action (CTA), all designed to share ideas, solve problems, and connect with your target audience efficiently.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul class="modal-features">
+                                <li>Interactive Design</li>
+                                <li>Data Security</li>
+                                <li>Responsive Design</li>
+                                <li>Accessibility</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h5>Tech Stack</h5>
+                            <div class="modal-tech-stack">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">Bootstrap</span>
+                            </div>
+                            
+                            <h5 class="mt-4">Project Info</h5>
+                            <p><strong>Group E:</strong> Blog Post</p>
+                            <p><strong>Duration:</strong> 1 year</p>
+                            <p><strong>Team Size:</strong> 6 members</p>
+                            
+                            <div class="mt-4">
+                                <a href="http://localhost/BLOG/FINALS/index.php" class="btn btn-primary-custom w-100 mb-2">Live Demo</a>
+                                <a href="https://github.com/KarlJerickBuccat/ITEC-116-BUCCAT/tree/main/FINALS" class="btn btn-outline-custom w-100">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6 - Group F -->
+    <div class="modal fade" id="projectModal6" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Smart App Admin</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="smartapp.png" 
+                         class="modal-project-img" alt="Smart App Admin">
+                    
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h4>Project Overview</h4>
+                            <p>The system will serve as a modern solution for enhancing business networking among its members. It provides a centralized platform for creating and sharing digital business
+ 
+profiles, reducing the need for paper-based calling cards and streamlining member-to-member engagement. </p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul class="modal-features">
+                                <li>Sales transaction processing</li>
+                                <li>Receipt generation</li>
+                                <li>Inventory management</li>
+                                <li>Customer management</li>
+                                <li>Sales reporting</li>
+                                <li>Cashier management</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h5>Tech Stack</h5>
+                            <div class="modal-tech-stack">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">Bootstrap</span>
+                            </div>
+                            
+                            <h5 class="mt-4">Project Info</h5>
+                            <p><strong>Group F:</strong> POS System</p>
+                            <p><strong>Duration:</strong> 1 year</p>
+                            <p><strong>Team Size:</strong> 6 members</p>
+                            
+                            <div class="mt-4">
+                                <a href="http://localhost/SMART%20APP%20ADMIN/admin/welcome.html" class="btn btn-primary-custom w-100 mb-2">Live Demo</a>
+                                <a href="https://github.com/carl-john-dev/smartapp-admin-capstone/tree/main/Admin" class="btn btn-outline-custom w-100">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-3">Systemㅤ<span>Integration</span></h4>
+                    <p>Showcasing exceptional projects per groups and digital solutions.</p>
+                    <div class="d-flex mt-4">
+                        <a href="https://github.com/carl-john-dev" class="social-icon"><i class="bi bi-github"></i></a>
+                        <a href="https://www.facebook.com/johncarl.222/" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/_jhncrlanthny/" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i> tc.carljohn.anthony@cvsu.edu.ph</li>
+                        <li class="mb-2"><i class="bi bi-phone me-2"></i> 09485808806</li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>View More Projects</h5>
+                    <p>Check all the final projects above.</p>
+                    <a href="#projects" class="view-project-btn">
+                        View All Projects <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; Bootsrap 5 Documentation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if(this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if(target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+                navbar.style.padding = '0.5rem 0';
+            } else {
+                navbar.style.boxShadow = 'none';
+                navbar.style.padding = '1rem 0';
+            }
+        });
+
+        // Project filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const projectItems = document.querySelectorAll('.project-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    projectItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'translateY(0)';
+                            }, 100);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
